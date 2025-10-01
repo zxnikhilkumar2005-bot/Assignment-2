@@ -1,0 +1,41 @@
+@font-face {
+    font-family: 'Jackdrift';
+    src: url(/Jackdriftdemo-YqLV4.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#box{
+    height: 100%;
+    width: 100%;
+    background-image: url("imge.jpg");
+    background-size: cover;
+    font-family: 'Jackdrift';
+    
+    
+}
+
+h1{
+    color: white;
+    text-align: center;
+    padding-top: 20%;
+    font-size: 50px;
+}
+
+
+button{
+    display: block;
+    margin: 300px auto;
+    padding: 10px 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
